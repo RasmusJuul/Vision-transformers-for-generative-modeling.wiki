@@ -14,6 +14,6 @@ How to run our training on HPC-cluster:
 
 **Submitting the job**
 - submit_a.sh runs on gpua100 queue and submit_v.sh runs on gpuv100 (a is faster, but has less nodes available)
-- Edit the .sh file to run the file you want
+- Edit the .sh file with the command line options you need for the run
 - Submit job to cluster (https://www.hpc.dtu.dk/?page_id=1416)
    - `bsub < submit_a.sh`
