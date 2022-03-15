@@ -10,7 +10,7 @@ How to run our training on HPC-cluster:
    - run `module load python3/3.9.10`
    - run `python3 -m venv "venv_name`
    - run `source venv_name/bin/activate`
-   - run `pip install -r requirements.txt`
+   - run `pip install -r requirements.txt -f https://download.pytorch.org/whl/cu113/torch_stable.html`
 
 **Submitting the job**
 - Copy submit.sh and make necessary changes (submit_gpuv100.sh if you wanna run on gpu)
