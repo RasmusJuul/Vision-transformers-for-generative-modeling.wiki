@@ -4,12 +4,14 @@ How to run our training on HPC-cluster:
 
 **Setup**
 - Login to DTU HPC-cluster (https://www.hpc.dtu.dk/?page_id=2501)
+   - run `ssh s123456@login2.hpc.dtu.dk` (with your student number)
+   - run `linuxsh`
 - Git clone repo
 - Change wkdir to git folder (`cd Vision-transformers-for-generative-modeling`)
 - Create virtual environment
    - run `module load python3/3.9.10`
-   - run `python3 -m venv "venv_name`
-   - run `source venv_name/bin/activate`
+   - run `python3 -m venv aml`
+   - run `source aml/bin/activate`
    - run `pip install -r requirements.txt -f https://download.pytorch.org/whl/cu113/torch_stable.html`
 
 **Submitting the job**
