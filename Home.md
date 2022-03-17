@@ -15,6 +15,7 @@ How to run our training on HPC-cluster:
    - run `pip install -r requirements.txt -f https://download.pytorch.org/whl/cu113/torch_stable.html`
 
 **Jupyter notebook**
+
 https://gitlab.com/schiotz/jupyter-DTU-databar
 
 **Submitting the job**
