@@ -14,6 +14,9 @@ How to run our training on HPC-cluster:
    - run `source aml/bin/activate`
    - run `pip install -r requirements.txt -f https://download.pytorch.org/whl/cu113/torch_stable.html`
 
+**Jupyter notebook**
+https://gitlab.com/schiotz/jupyter-DTU-databar
+
 **Submitting the job**
 - submit_a.sh runs on gpua100 queue and submit_v.sh runs on gpuv100 (a is faster, but has less nodes available)
 - Edit the .sh file with the command line options you need for the run
