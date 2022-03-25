@@ -13,6 +13,8 @@ How to run our training on HPC-cluster:
    - run `python3 -m venv aml`
    - run `source aml/bin/activate`
    - run `pip install -r requirements.txt -f https://download.pytorch.org/whl/cu113/torch_stable.html`
+- Download data
+   - run `dvc pull` (most likely have to log in the first time)
 
 **Jupyter notebook**
 
