@@ -15,6 +15,7 @@ How to run our training on HPC-cluster:
    - run `pip install -r requirements.txt -f https://download.pytorch.org/whl/cu113/torch_stable.html`
 - Download data
    - run `dvc pull` (most likely have to log in the first time)
+   - run `unzip data.zip`
 
 **Jupyter notebook**
 
